@@ -1,0 +1,1 @@
+import Sidebar from '../components/Sidebar';export default ()=> <div className='layout'><Sidebar/><div className='content'><h2>Patient CRUD</h2><button>Add Patient</button><table><tbody><tr><td>John</td><td>Edit</td><td>Delete</td></tr></tbody></table></div></div>;

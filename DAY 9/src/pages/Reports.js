@@ -1,0 +1,1 @@
+import Sidebar from '../components/Sidebar';export default ()=> <div className='layout'><Sidebar/><div className='content'><h2>Reports & Analytics</h2></div></div>;

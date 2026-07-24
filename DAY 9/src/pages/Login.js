@@ -1,0 +1,1 @@
+export default ()=> <div className='content'><h2>Login</h2><input placeholder='Email'/><input placeholder='Password'/><button>Login</button></div>;
